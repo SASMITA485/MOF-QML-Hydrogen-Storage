@@ -1,0 +1,18 @@
+MANUSCRIPT GITHUB LINK — TO BE ACTIVATED AFTER ACCEPTANCE
+
+Recommended manuscript wording:
+
+"All code and analysis scripts used in this study will be made available
+at GitHub: [REPOSITORY LINK] upon acceptance of the manuscript."
+
+After acceptance, replace [REPOSITORY LINK] with:
+
+https://github.com/<YOUR-USERNAME>/<YOUR-REPOSITORY>
+
+Recommended current status:
+- GitHub repository: PRIVATE
+- Manuscript hyperlink: leave inactive / placeholder until acceptance
+- After acceptance: make the repository PUBLIC and activate the manuscript link
+
+Do not put a guessed GitHub URL into the manuscript before the repository
+owner and repository name have been finalized.

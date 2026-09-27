@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Quantum Machine Learning for Hydrogen Storage Capacity Prediction in Metal-Organic Frameworks"
+message: "If you use this repository, please cite the associated manuscript."
+type: software
+authors:
+  - family-names: Acharya
+    given-names: Sasmita
+  - family-names: Singh
+    given-names: Ramandeep
+  - family-names: Kumar
+    given-names: Ashok
+    email: ashokphy@cup.edu.in
+repository-code: "https://github.com/REPLACE-WITH-GITHUB-USERNAME/REPLACE-WITH-REPOSITORY-NAME"
+license: "TBD"

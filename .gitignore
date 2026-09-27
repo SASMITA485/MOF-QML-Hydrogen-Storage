@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local data
+*.csv
+*.fits
+*.h5
+*.hdf5
+*.parquet
+data/
+dataset/
+datasets/
+
+# Large/generated model files
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+
+# Generated figures/results
+figures/generated/
+results/generated/
+*.tiff
+*.png
+*.pdf
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Local logs
+*.log
